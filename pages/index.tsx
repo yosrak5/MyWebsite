@@ -7,7 +7,7 @@ import emailjs from '@emailjs/browser';
 import Hero from '../src/components/Sections/Hero/Hero';
 import Perks from '../src/components/Sections/Perks/Perks';
 import Projects from '../src/components/Sections/Projects/Projects';
-import Experience from '../src/components/Sections/TechTools/TechTools';
+//import Experience from '../src/components/Sections/TechTools/TechTools';
 
 //import About from '../src/components/Sections/About/About';
 import CTA from '../src/components/Sections/CallToAction/CTA';
@@ -154,7 +154,6 @@ const Home: NextPage = () => {
           <Hero />
           <Perks />
           <JourneyTimeline /> {/* Moved before Experience */}
-          <Experience iconsArray={[]} />
           <Projects projectsArray={projectsData} />
           <Certificates />
           

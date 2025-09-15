@@ -26,11 +26,11 @@ export interface IInput {
     type?: string;
 }
 export interface IContactBox {
-    t1 : string;
-    t2 : string;
-    t3 : string;
-    target ?: string;
-    href: string;
+  t1: string;
+  t2: string;
+  t3: string;
+  href?: string;  // ← Add ? to make it optional
+  target?: string;
 }
 
 export interface ICustomDrawer extends INavbar {

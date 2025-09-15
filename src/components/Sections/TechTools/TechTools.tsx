@@ -7,47 +7,42 @@ import gsap from 'gsap';
 
 const toolsArray = [
   // Programming & Scripting
-  {  icon: '/OIP.png', isBackend: true },
-  // { icon: '/sql.png', isBackend: true },
+  { title: 'Python', icon: '/OIP.png', isBackend: true },
+  // { title: 'SQL', icon: '/sql.png', isBackend: true },
 
-   // Databases
-  {icon: '/postgres.png', isBackend: true },
-
-//{ title: 'SQL', icon: '/icons/sql.png', isBackend: true },
+  // Databases
+  { title: 'PostgreSQL', icon: '/postgres.png', isBackend: true },
+  // { title: 'SQL', icon: '/icons/sql.png', isBackend: true },
   // { title: 'Bash', icon: '/icons/bash.png', isBackend: true },
 
   // Data Manipulation
-  { icon: '/sparkk.png', isBackend: true },
-  { icon: '/hadoop.png', isBackend: true },
-  { icon: '/kafka.png', isBackend: true },
+  { title: 'Spark', icon: '/sparkk.png', isBackend: true },
+  { title: 'Hadoop', icon: '/hadoop.png', isBackend: true },
+  { title: 'Kafka', icon: '/kafka.png', isBackend: true },
   // { title: 'Pandas', icon: '/icons/pandas.png', isBackend: true },
 
- 
- 
-
   // ETL & Integration
-  { icon: '/snaplogic.png', isBackend: true },
-  {  icon: '/airflow.png', isBackend: true },
-  {  icon: '/dbt.png', isBackend: true },
+  { title: 'SnapLogic', icon: '/snaplogic.png', isBackend: true },
+  { title: 'Airflow', icon: '/airflow.png', isBackend: true },
+  { title: 'dbt', icon: '/dbt.png', isBackend: true },
 
   // Cloud
-  { icon: '/azure.png', isBackend: true },
+  { title: 'Azure', icon: '/azure.png', isBackend: true },
   // { title: 'GCP', icon: '/icons/gcp.png', isBackend: true },
-  { icon: '/AWS.png', isBackend: true },
+  { title: 'AWS', icon: '/AWS.png', isBackend: true },
 
   // Tools / Others
-  {  icon: '/powerbi.png', isBackend: false },
+  { title: 'Power BI', icon: '/powerbi.png', isBackend: false },
   // { title: 'BI Publisher', icon: '/icons/bi.png', isBackend: false },
-  {  icon: '/docker.png', isBackend: false },
+  { title: 'Docker', icon: '/docker.png', isBackend: false },
    
-  { icon: '/Oracle.png', isBackend: true },
-  {  icon: '/SAP.png', isBackend: false },
+  { title: 'Oracle', icon: '/Oracle.png', isBackend: true },
+  { title: 'SAP', icon: '/SAP.png', isBackend: false },
   // { title: 'Git', icon: '/icons/git.png', isBackend: false },
   // { title: 'Jira', icon: '/icons/jira.png', isBackend: false },
   
   // { title: 'CI/CD (Jenkins)', icon: '/icons/jenkins.png', isBackend: false },
 ];
-
 const TechTools = () => {
   const colorMode = useContext(ColorModeContext);
 

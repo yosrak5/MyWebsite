@@ -27,10 +27,13 @@ const ContactBox = ({t1, t2, t3,target,href} : IContactBox) => {
                 },
                 fontWeight: '600'
             }}>
-                <a href={`${href}`} target={target || '_self'} >
-
-                {t1}
-                </a>
+                {href ? ( // Only wrap in <a> tag if href is provided
+                    <a href={href} target={target || '_self'}>
+                        {t1}
+                    </a>
+                ) : (
+                    t1 // Just render text if no href
+                )}
             </Typography>
             <Box
                 sx={{
